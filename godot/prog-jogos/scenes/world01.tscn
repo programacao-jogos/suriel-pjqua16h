@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://4gb0l0dg8fx2"]
+
+[ext_resource type="PackedScene" uid="uid://c1ao4h4gke0dl" path="res://scenes/player.tscn" id="1_0x1uh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i7mhu"]
+size = Vector2(1149, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q1unp"]
+size = Vector2(1152, 26)
+
+[node name="world01" type="Node2D" unique_id=1353103668]
+
+[node name="arena_visual" type="Polygon2D" parent="." unique_id=66221875]
+position = Vector2(-1.3115005, 1.9984385)
+scale = Vector2(0.99913496, 0.99692786)
+color = Color(0.105882, 0.129412, 0.168627, 1)
+polygon = PackedVector2Array(796, 324.99997, 1372.905, 325, 1948.9973, 325, 1948.9973, 973.9969, 796, 974.9969)
+
+[node name="casas" type="Node2D" parent="." unique_id=2085205331]
+
+[node name="wall" type="StaticBody2D" parent="casas" unique_id=1899841699]
+position = Vector2(1155, 366)
+metadata/_edit_group_ = true
+
+[node name="visual" type="Polygon2D" parent="casas/wall" unique_id=891862724]
+position = Vector2(1037.158, -21.42856)
+scale = Vector2(3.7993424, 0.464286)
+color = Color(0.1779497, 0.29960522, 0.9999922, 1)
+polygon = PackedVector2Array(-368, -40, -65.57922, -40, -65.57922, -12.000061, -65.57922, 15.999939, -368, 16)
+uv = PackedVector2Array(-168, -40, 112, -40, 112, 16, -168, 16)
+
+[node name="collision1" type="CollisionShape2D" parent="casas/wall" unique_id=1866727245]
+position = Vector2(213.5, -27)
+shape = SubResource("RectangleShape2D_i7mhu")
+
+[node name="wall2" type="StaticBody2D" parent="casas" unique_id=546926878]
+position = Vector2(1152, 988)
+metadata/_edit_group_ = true
+
+[node name="visual" type="Polygon2D" parent="casas/wall2" unique_id=1976608079]
+position = Vector2(1038.6316, -21.42856)
+scale = Vector2(3.8223684, 0.464286)
+color = Color(0.1779497, 0.29960522, 0.9999922, 1)
+polygon = PackedVector2Array(-365.38385, -39.999878, -64, -40, -64, 16, -365.38385, 16.000244, -365.38385, -11.999756)
+uv = PackedVector2Array(-168, -40, 112, -40, 112, 16, -168, 16)
+
+[node name="collision2" type="CollisionShape2D" parent="casas/wall2" unique_id=507306504]
+position = Vector2(218, -27)
+shape = SubResource("RectangleShape2D_q1unp")
+
+[node name="wall3" type="StaticBody2D" parent="casas" unique_id=29004354]
+position = Vector2(709, 599)
+rotation = 1.5707964
+metadata/_edit_group_ = true
+
+[node name="visual" type="Polygon2D" parent="casas/wall3" unique_id=582064924]
+position = Vector2(504.31177, -21.42856)
+scale = Vector2(2.1161382, 0.464286)
+color = Color(0.1779497, 0.29960522, 0.9999922, 1)
+polygon = PackedVector2Array(-368, -40, -64, -40, -64, 16, -368, 16)
+uv = PackedVector2Array(-168, -40, 112, -40, 112, 16, -168, 16)
+
+[node name="wall4" type="StaticBody2D" parent="casas" unique_id=2020464529]
+position = Vector2(1989, 622)
+rotation = 1.5707964
+metadata/_edit_group_ = true
+
+[node name="visual" type="Polygon2D" parent="casas/wall4" unique_id=1717288021]
+position = Vector2(504.31177, -21.42856)
+scale = Vector2(2.1161382, 0.464286)
+color = Color(0.1779497, 0.29960522, 0.9999922, 1)
+polygon = PackedVector2Array(-368, -40, -64, -40, -64, 16, -368, 16)
+uv = PackedVector2Array(-168, -40, 112, -40, 112, 16, -168, 16)
+
+[node name="player" parent="." unique_id=640426988 instance=ExtResource("1_0x1uh")]
+position = Vector2(1400, 680)
