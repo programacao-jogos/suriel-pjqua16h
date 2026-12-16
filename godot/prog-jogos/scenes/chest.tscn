@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bcxru5rauqgp8"]
+
+[ext_resource type="Texture2D" uid="uid://dnurrk10wktgq" path="res://assets/Ninja Adventure - Asset Pack/Items/Treasure/BigTreasureChest.png" id="1_oii8l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i7mhu"]
+size = Vector2(16.105274, 12.662088)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sy5e1"]
+atlas = ExtResource("1_oii8l")
+region = Rect2(0, 0, 16, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gqd3d"]
+atlas = ExtResource("1_oii8l")
+region = Rect2(16, 0, 16, 14)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i7mhu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sy5e1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gqd3d")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}]
+
+[node name="Chast" type="StaticBody2D" unique_id=894626957]
+position = Vector2(-0.99488735, 5.989781)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1385843996]
+position = Vector2(-0.031297922, 1.0031662)
+shape = SubResource("RectangleShape2D_i7mhu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1555243461]
+position = Vector2(0, -0.07432175)
+scale = Vector2(1, 1.0106174)
+sprite_frames = SubResource("SpriteFrames_i7mhu")
+animation = &"open"
+frame_progress = 0.77745205
+
+[node name="Area2D" type="Area2D" parent="." unique_id=237283275]

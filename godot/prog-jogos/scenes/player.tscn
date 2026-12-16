@@ -5,23 +5,27 @@
 [ext_resource type="Script" uid="uid://c7w0ea5ty3wgs" path="res://scripts/Camera.cs" id="3_camera"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
-size = Vector2(64, 64)
+size = Vector2(60.065247, 60.018784)
 
 [node name="player" type="CharacterBody2D" unique_id=640426988 groups=["player"]]
+position = Vector2(571.0354, 341.89893)
+scale = Vector2(0.72422194, 0.72422194)
 script = ExtResource("2_g2els")
 metadata/_edit_group_ = true
 
 [node name="sprite" type="Sprite2D" parent="." unique_id=817925288]
-position = Vector2(-30, -30)
-scale = Vector2(0.53125, 0.53125)
+position = Vector2(-29.999018, -27.989044)
+scale = Vector2(0.4, 0.4)
 texture = ExtResource("1_g2els")
 
 [node name="collision" type="CollisionShape2D" parent="." unique_id=1882979999]
-position = Vector2(-30, -30)
+position = Vector2(-29.934097, -27.953943)
+scale = Vector2(0.8, 0.8)
 shape = SubResource("RectangleShape2D_player")
 
 [node name="camera" type="Camera2D" parent="." unique_id=1652613470]
-position = Vector2(-30, -30)
+position = Vector2(-29.934097, -27.953945)
+zoom = Vector2(10, 10)
 limit_left = 0
 limit_top = 0
 limit_right = 2304
